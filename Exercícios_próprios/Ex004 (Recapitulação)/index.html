@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora (Para recapitular)</title>
+    <style>
+
+        body{
+
+            background-color: lightblue;
+            color: black;
+
+        }
+
+    </style>
+</head>
+<body>
+    
+    <script>
+
+        var nome = prompt('Digite o seu nome: ');
+
+        var n1 = parseFloat(prompt('Digite o Primeiro número: '));
+
+        var operacao = prompt('Digite a operação(+-*/): ');
+
+        var n2 = parseFloat(prompt('Digite o Segundo número: '));
+
+        if (operacao === '+') {
+
+            var s = n1 + n2
+            var op = 'Adição'
+
+        }
+
+        else if (operacao === '-') {
+
+            var s = n1 - n2
+            var op = 'Subtração'
+
+        }
+
+        else if (operacao === '*') {
+
+            var s = n1 * n2
+            var op = 'Multiplicação'
+
+        }
+
+        else if (operacao === '/') {
+
+            var s = n1 / n2
+            var op = 'Divisão'
+
+        }
+
+        else {
+
+            document.write(`${nome}, a operação é inválida.`);
+
+        }
+
+        document.write(`${nome}, o resultado da ${op} de ${n1} ${operacao} ${n2} é igual a: ${s}`);
+
+    </script>
+
+</body>
+</html>
