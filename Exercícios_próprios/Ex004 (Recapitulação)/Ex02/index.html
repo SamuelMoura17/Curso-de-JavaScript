@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style> /* CSS */
+
+        *{
+
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+
+        }
+
+        body{
+
+            display: flex;
+
+            height: 100vh;
+
+            background-color: rgb(11, 11, 31);
+            color: white;
+            
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 1rem;
+
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        div#conteiner{
+
+            width: 350px;
+            height: 34vh;
+
+            padding: 32px;
+
+            background-color: rgba(39, 39, 90, 0.548);
+
+            border-radius: 50px 0px 50px 0px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: start;
+            align-items: center;
+
+        }
+        
+        h1{
+
+            margin-bottom: 20px;
+            
+            text-align: center;
+
+        }
+
+        input{
+
+            width: 80%;
+
+            border-radius: 6px;
+
+            border: none;
+
+            padding: 10px;
+
+            margin-bottom: 16px;
+
+        }
+
+        button{
+
+            width: 30%;
+
+            background-color: rgba(112, 36, 184, 0.863);
+            color: white;
+
+            border: none;
+
+            cursor: pointer;
+
+            padding: 8px;
+
+            border-radius: 6px;
+
+        }
+
+    </style>
+</head>
+<body> <!-- HTML -->
+
+    <div id="conteiner">
+
+        <h1>Celsius para Fahrenheit</h1>
+
+        <input type="number" id="celsius" placeholder="Digite a Temp em °C: ">
+
+        <button onclick="converter()">Converter</button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script> /* JavaScript */
+
+
+
+    </script>
+    
+</body>
+</html>
