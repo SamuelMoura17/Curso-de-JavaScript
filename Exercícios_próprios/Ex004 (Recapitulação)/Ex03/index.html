@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 03</title>
+    <style> /* CSS */
+
+        :root{
+
+            --cor1: #0f172a;
+            --cor2: #e2e8f0;
+            --cor3: #38bdf8
+
+        }
+
+        body{
+
+            background-color: var(--cor1);
+            color: var(--cor2);
+
+        }
+
+        h1, p{
+
+            text-align: center;
+
+        }
+
+         h1{
+
+            margin-bottom: 50px;
+
+            color: var(--cor3);
+
+        }
+
+        p{
+
+            font-size: 1.5rem;
+
+            color: var(--cor2);
+
+        }
+
+    </style>
+</head>
+<body> <!-- HTML -->
+    
+    <h1>Veja seu nome em diferentes jeitos!</h1>
+
+    <script> /* JavaScript */
+
+        var nome = prompt('Digite o seu nome: ')
+
+        document.write(`<p>Olá, <strong>${nome}!</strong> o seu nome tem ${nome.length} letras!</p>`);
+
+        document.write(`<p>Seu nome em letras maiúsculas é assim: <strong>${nome.toUpperCase()}!</strong></p>`)
+
+        document.write(`<p>Seu nome em letras minúsculas é assim: <strong>${nome.toLowerCase()}!</strong></p>`)
+
+    </script>
+
+</body>
+</html>
