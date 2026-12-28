@@ -4,8 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercício 04</title>
+    <style>
+
+        p{
+
+            font-size: 1.5rem;
+
+        }
+
+    </style>
 </head>
 <body>
-    
+
+    <h1>Treinando um pouco mais de DOM</h1>
+
+    <p>Olá mundo</p>
+
+    <p>Vai <strong>Corinthians!</strong></p>
+
+    <p id="msg">Chupa Palmeiras!</p>
+
+    <script>
+
+        var corpo = document.body
+        corpo.style.background = '#F3E5D0'
+        corpo.style.color = '#E8985E'
+
+        var p = document.getElementsByTagName('p')[2]
+
+        p.innerText = 'Corinthians maior do Brasil e do mundo!'
+        p.style.color = 'black'
+
+    </script>
+
 </body>
 </html>
